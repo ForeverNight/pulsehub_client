@@ -1,0 +1,24 @@
+# PulseHub Client configuration (flat INI format - no sections)
+#
+# Precedence (highest wins):
+#   1. --config flag
+#   2. PULSEHUB_* environment variables
+#   3. Local file next to the executable (pulse.ini / pulse.conf)
+#   4. System location:
+#        Windows: C:\ProgramData\Pulsehub\pulse.ini
+#        Unix:    /etc/pulsehub/pulse.conf
+#   5. Defaults
+#
+# On Windows both .ini and .conf are supported next to the binary.
+
+# Base URL of the PulseHub server (no trailing slash)
+url = http://localhost:3000
+
+# Unique identifier for this host (required)
+host_id = my-server-01
+
+# Optional IP or hostname the server should use to reach this host
+# address = 192.168.1.50
+
+# How often to send a ping after initial registration
+ping_interval = 30s
